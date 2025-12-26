@@ -1,0 +1,73 @@
+Synaptech - Technology Ecosystem
+ 
+1. Main block
+Goal: to immediately create an impression of technological strength, partnership, and mission.
+ 
+Text:
+Synaptech - a smart technological ecosystem
+We solve complex technological challenges.
+We connect companies, engineers, and ideas to create solutions for the future.
+🔘 [Join the ecosystem] (button to contact form)
+ 
+2. About the company
+Goal: briefly explain the mission, origin, and role of the company as an integrator.
+ 
+Text:
+Synaptech is a technological ecosystem that helps find, adapt, and implement modern engineering solutions and components for business and industry.
+We work at the intersection of technology, analytics, and practical implementation.
+From communication and sensor systems to software platforms, automation, and intelligent solutions.
+We don't just supply components - we help build technology systems that work.
+Our strength lies in our expertise, connections, and flexible approach to customer tasks.
+ 
+3. Solution areas
+Visual: cards with icons and brief descriptions.
+ 
+Categories:
+-    Technological integration: we combine devices, sensors, software, and platforms into unified systems;
+-    R&D and prototyping: we adapt existing technologies and create new solutions for specific tasks;
+-    supply of technological components: we select and provide reliable components and modules from trusted manufacturers;
+-    logistics and support: we accompany the technology from selection to implementation;
+-    price-quality optimization: in-depth market knowledge and direct access to manufacturers.
+ 
+4. Partner ecosystem
+Goal: to show that Synaptech is not a lone company, but an integration platform.
+Visually:
+Interactive map or diagram of connections: startups, laboratories, universities.
+ 
+Text:
+We create an environment where innovation works for results.
+Synaptech brings together developers, researchers, manufacturers, and consumers. Our mission is to create new connections, generate ideas, and launch innovations. Synaptech is a neural network of solutions in the real world.
+🔘 [Become a partner]
+ 
+5. Advantages of cooperation
+Text:
+- Comprehensive thinking - from problem to prototype;
+- Extensive network of suppliers and partners;
+- Engineering analytics + business logic;
+- Rapid response, scalable solutions;
+- Transparency and trust in working with partners
+ 
+6. Mission and values
+Text:
+We believe that technology should be practical, understandable, and useful.
+Our mission is to bring together knowledge, technology, and people to create sustainable and effective solutions.
+Our vision is a world where every technology has practical value and delivers measurable results.
+ 
+7. Contacts / Partnership
+Drop-down list:
+-    select purpose (drop-down list): “Partnership” / “Request for solution” / “R&D cooperation” / “Component supply”
+ 
+Text:
+You have a task - we will help you find a solution.
+Write to us - and we will connect the necessary technologies, partners, and experience.
+[email]
+[Telegram]
+[Feedback form]
+ 
+ 
+ 
+8. Footer
+ 
+Text:
+© 2026 Synaptech. Technology Ecosystem.
+ 
